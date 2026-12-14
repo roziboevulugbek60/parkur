@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3D PARKOUR</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="game"></div>
+
+  <!-- BOSH MENYU -->
+  <div id="menu" class="screen">
+    <div class="menu-card">
+      <div class="logo">3D <span>PARKOUR</span></div>
+      <p class="subtitle">ULTIMATE PLATFORM CHALLENGE</p>
+      <div class="menu-line"></div>
+      <p class="description">
+        Cheksiz sakrashlar, xavfli platformalar va katta sarguzasht!
+      </p>
+      <button id="startBtn" class="main-btn">O'YINNI BOSHLASH</button>
+      <div class="menu-info">
+        <span>WASD — Harakat</span>
+        <span>SPACE — Sakrash</span>
+        <span>SHIFT — Yugurish</span>
+        <span>E — Arqon</span>
+      </div>
+      <div class="creator">CREATED BY ULUG'BEK</div>
+    </div>
+  </div>
+
+  <!-- O'YIN HUD -->
+  <div id="hud" class="hidden">
+    <div class="hud-top">
+      <div class="stat-card">
+        <small>BALL</small>
+        <strong id="score">0</strong>
+      </div>
+      <div class="stat-card">
+        <small>COIN</small>
+        <strong id="coins">0</strong>
+      </div>
+      <div class="stat-card">
+        <small>VAQT</small>
+        <strong id="timer">00:00</strong>
+      </div>
+      <div class="stat-card">
+        <small>BOSQICH</small>
+        <strong id="level">01</strong>
+      </div>
+    </div>
+
+    <div class="hud-bottom">
+      <div class="progress-box">
+        <div class="progress-label">
+          <span>PROGRESS</span>
+          <span id="progressText">0%</span>
+        </div>
+        <div class="progress-track">
+          <div id="progressBar"></div>
+        </div>
+      </div>
+      <button id="pauseBtn">Ⅱ</button>
+    </div>
+    <div id="message"></div>
+  </div>
+
+  <!-- PAUSE -->
+  <div id="pauseScreen" class="screen hidden">
+    <div class="menu-card small-card">
+      <h1>PAUZA</h1>
+      <p>O'yin vaqtincha to'xtatildi.</p>
+      <button id="resumeBtn" class="main-btn">DAVOM ETISH</button>
+      <button id="restartBtn" class="secondary-btn">QAYTA BOSHLASH</button>
+      <button id="homeBtn" class="secondary-btn">BOSH MENYU</button>
+    </div>
+  </div>
+
+  <!-- GAME OVER -->
+  <div id="gameOver" class="screen hidden">
+    <div class="menu-card small-card">
+      <h1>O'YIN TUGADI</h1>
+      <p>Lava yoki balandlikdan tushib ketdingiz!</p>
+      <button id="retryBtn" class="main-btn">QAYTA URINISH</button>
+      <button id="gameHomeBtn" class="secondary-btn">BOSH MENYU</button>
+    </div>
+  </div>
+
+  <!-- WIN -->
+  <div id="winScreen" class="screen hidden">
+    <div class="menu-card small-card">
+      <h1 class="win-title">G'ALABA!</h1>
+      <p>Tabriklaymiz! Parkur muvaffaqiyatli yakunlandi.</p>
+      <div class="result">
+        <p>Yig'ilgan ball: <strong id="finalScore">0</strong></p>
+        <p>Yig'ilgan tangalar: <strong id="finalCoins">0</strong></p>
+        <p>Vaqt: <strong id="finalTime">00:00</strong></p>
+        <p>Rekord: <strong id="finalRecord">0</strong></p>
+      </div>
+      <button id="playAgainBtn" class="main-btn">YANA O'YNASH</button>
+      <button id="winHomeBtn" class="secondary-btn">BOSH MENYU</button>
+    </div>
+  </div>
+
+  <!-- TELEFON BOSHQARUVI -->
+  <div id="mobileControls" class="hidden">
+    <div class="joystick">
+      <button data-key="w" class="control up">▲</button>
+      <button data-key="a" class="control left">◀</button>
+      <button data-key="s" class="control down">▼</button>
+      <button data-key="d" class="control right">▶</button>
+    </div>
+    <div class="action-buttons">
+      <button data-key="shift" class="action-btn run">RUN</button>
+      <button data-key="space" class="action-btn jump">JUMP</button>
+      <button data-key="e" class="action-btn rope">ROPE</button>
+    </div>
+  </div>
+
+  <div id="loading">3D PARKOUR LOADING...</div>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
